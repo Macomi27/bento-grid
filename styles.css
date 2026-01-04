@@ -11,7 +11,7 @@
 }
 
 .main {
-  width: 75%;
+  width: 85%;
   margin-inline: auto;
   min-height: 120vh;
   display: grid;
@@ -32,9 +32,9 @@
   padding: 2.5rem 1rem 0 1rem;
   background-color: hsl(31, 66%, 93%);
 }
-/* 
+
 .card-create-content h2 {
-  font-size: 2em;
+  font-size: 2.5em;
   font-weight: 500;
 }
 
@@ -50,7 +50,7 @@
 
 img {
   width: 100%;
-} */
+}
 
 .card-hero {
   grid-column: 4/10;
@@ -63,9 +63,9 @@ img {
   color: hsl(0, 0%, 100%);
   padding: 2.5rem 2rem;
 }
-/* 
+
 .card-hero h1 {
-  font-size: 2.4em;
+  font-size: 3em;
   text-align: center;
 }
 
@@ -80,7 +80,7 @@ h1 span {
 
 .card-hero p {
   font-size: 0.9em;
-} */
+}
 
 .card-schedule {
   grid-column: 10/13;
@@ -88,12 +88,12 @@ h1 span {
   background-color: hsl(254, 88%, 90%);
   display: flex;
   flex-direction: column;
-  padding: 2rem 1.5rem;
+  padding: 3rem 1.5rem;
   justify-content: space-between;
   overflow: hidden;
   position: relative;
 }
-/* 
+
 .card-schedule h4 {
   font-size: 1.8em;
   font-weight: 600;
@@ -114,7 +114,7 @@ h1 span {
 .card-schedule p {
   font-size: 1em;
   font-weight: 500;
-} */
+}
 
 .card-accounts {
   --light-bg: 31, 66%, 93%;
@@ -126,13 +126,15 @@ h1 span {
   overflow: hidden;
 }
 
-/* .manage-accounts {
+.manage-accounts {
   width: 17rem;
 }
 
 .card-accounts h4 {
-  font-size: 1.8rem;
-} */
+  font-size: 2.4em;
+  margin-top: 0.8rem;
+  font-weight: 450;
+}
 
 .card-calendar {
   grid-column: 7/10;
@@ -140,22 +142,38 @@ h1 span {
   padding: 1rem;
   overflow: hidden;
   background-color: hsl(39, 100%, 71%);
-  position: relative;
 }
-/* 
+
 .card-calendar h4 {
-  font-size: 1.8rem;
+  font-size: 2.4em;
+  font-weight: 450;
 }
 
 .posting-sched {
-  position: absolute;
-  top: 70%;
-} */
+  margin-top: 0.8rem;
+}
 
 .card-write {
   grid-column: 1/4;
   grid-row: span 3;
-  /* background-color: blue; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  background: hsl(39, 100%, 71%);
+}
+
+.card-write h2 {
+  font-size: 2.5em;
+  font-weight: 500;
+}
+
+.write-content-img {
+  width: 100%;
+}
+
+.write-content-img > img {
+  width: 100%;
 }
 
 .card-growth {
