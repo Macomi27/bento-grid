@@ -22,7 +22,6 @@
 }
 
 .card {
-  border: 1px solid black;
   border-radius: 0.5rem;
 }
 
@@ -179,13 +178,54 @@ h1 span {
 .card-growth {
   grid-column: 4/7;
   grid-row: span 2;
-  background: blue;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: hsl(0, 0%, 100%);
+}
+
+.card-growth h2 {
+  font-size: 2.8em;
+  font-weight: 600;
+}
+
+.card-growth p {
+  font-size: 1em;
+  font-weight: 400;
+  margin-block: 1rem 2rem;
+}
+
+.growth-img {
+  width: 100%;
+}
+
+.growth-img > img {
+  width: 100%;
 }
 
 .card-followers {
   grid-column: 7/13;
   grid-row: span 2;
-  background: blue;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: hsl(256, 67%, 59%);
+}
+
+.grow-followers-img {
+  width: 100%;
+}
+
+.grow-followers-img > img {
+  width: 100%;
+}
+
+.card-followers h4 {
+  font-size: 2.4em;
+  font-weight: 500;
+  color: hsl(0, 0%, 100%);
 }
 
 .attribution {
