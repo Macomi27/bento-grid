@@ -6,9 +6,32 @@
   box-sizing: border-box;
 }
 
+/* DM Sans variable font import */
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/DMSans-VariableFont_opsz,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/DMSans-Italic-VariableFont_opsz,wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
 .bento-container {
   width: 100%;
-  background-color: hsl(var(--light-bg), 9);
+  background-color: hsla(0, 100%, 98%, 0.808);
 }
 
 .main {
@@ -193,7 +216,7 @@ h1 span {
 
 .card-growth p {
   font-size: 1em;
-  font-weight: 400;
+  font-weight: 500;
   margin-block: 1rem 2rem;
 }
 
@@ -258,9 +281,29 @@ h1 span {
   }
   .card-schedule {
     order: 4;
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .schedule-img {
+    position: relative;
+    width: 100%;
+    left: 50%;
+    transform: translate(-50%);
   }
   .card-followers {
     order: 5;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .grow-followers-img {
+    width: 70%;
+  }
+
+  .card-followers h4 {
+    text-align: center;
   }
   .card-growth {
     order: 6;
@@ -268,7 +311,12 @@ h1 span {
   .card-create {
     order: 7;
   }
+
+  .create-post {
+    width: 70%;
+  }
   .card-write {
     order: 8;
+    gap: 1rem;
   }
 }
