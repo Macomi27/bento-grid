@@ -244,6 +244,31 @@ h1 span {
     display: flex;
     flex-direction: column;
     margin-block: 2rem 0;
-    gap: 1rem;
+    gap: 2rem;
+  }
+
+  .card-hero {
+    order: 1;
+  }
+  .card-accounts {
+    order: 2;
+  }
+  .card-calendar {
+    order: 3;
+  }
+  .card-schedule {
+    order: 4;
+  }
+  .card-followers {
+    order: 5;
+  }
+  .card-growth {
+    order: 6;
+  }
+  .card-create {
+    order: 7;
+  }
+  .card-write {
+    order: 8;
   }
 }
